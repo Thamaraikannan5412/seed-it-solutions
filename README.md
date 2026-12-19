@@ -4,16 +4,17 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-11%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-1-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-10-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-12%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-1-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-11-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **JAVA**: 11 solutions
+- **JAVA**: 12 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-19 | [Q0.56 - Sum of Factorials from 1 to N](./Problems/Level-1/General/Q0.56-sum-of-factorials-from-1-to-n) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.56-sum-of-factorials-from-1-to-n) |
 | 2026-12-19 | [Q0.23 - Size of Integer in Bytes](./Problems/Level-1/General/Q0.23-size-of-integer-in-bytes) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.23-size-of-integer-in-bytes) |
 | 2026-12-19 | [Q0.22 - Print Float in Scientific Notation](./Problems/Level-1/General/Q0.22-print-float-in-scientific-notation) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.22-print-float-in-scientific-notation) |
 | 2026-12-19 | [Q0.16 - Zero Padded Integer Formatting](./Problems/Level-1/General/Q0.16-zero-padded-integer-formatting) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.16-zero-padded-integer-formatting) |
@@ -29,7 +30,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (11 Problems)</b></summary>
+<summary><b>Level 1 (12 Problems)</b></summary>
 
 - [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · java
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) `Easy` · java
@@ -42,6 +43,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.20 — Print Newline Escape Literal](./Problems/Level-1/General/Q0.20-print-newline-escape-literal) `Easy` · java
 - [Q0.22 — Print Float in Scientific Notation](./Problems/Level-1/General/Q0.22-print-float-in-scientific-notation) `Easy` · java
 - [Q0.23 — Size of Integer in Bytes](./Problems/Level-1/General/Q0.23-size-of-integer-in-bytes) `Easy` · java
+- [Q0.56 — Sum of Factorials from 1 to N](./Problems/Level-1/General/Q0.56-sum-of-factorials-from-1-to-n) `Easy` · java
 
 </details>
 
