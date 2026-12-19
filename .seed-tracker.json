@@ -130,8 +130,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.20-print-newline-escape-literal",
       "lastSolvedAt": "2026-12-19T14:02:18.734Z"
+    },
+    "Q0.22": {
+      "questionId": "Q0.22",
+      "title": "Print Float in Scientific Notation",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.22-print-float-in-scientific-notation",
+      "lastSolvedAt": "2026-12-19T14:03:47.828Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-19T14:03:44.476Z"
+  "lastSynced": "2026-12-19T14:03:47.828Z"
 }
