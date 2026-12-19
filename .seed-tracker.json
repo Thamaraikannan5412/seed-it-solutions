@@ -96,14 +96,14 @@
       "questionId": "Q0.14",
       "title": "ASCII Code to Character",
       "level": 1,
-      "category": "General",
-      "difficulty": "Easy",
+      "category": "Math",
+      "difficulty": "Beginner",
       "language": "java",
       "languages": [
         "java"
       ],
-      "folderPath": "Problems/Level-1/General/Q0.14-ascii-code-to-character",
-      "lastSolvedAt": "2026-12-19T14:02:11.531Z"
+      "folderPath": "Problems/Level-1/Math/Q0.14-ascii-code-to-character",
+      "lastSolvedAt": "2026-12-19T14:25:17.943Z"
     },
     "Q0.15": {
       "questionId": "Q0.15",
@@ -172,5 +172,5 @@
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-19T14:24:49.441Z"
+  "lastSynced": "2026-12-19T14:25:17.943Z"
 }
