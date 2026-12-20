@@ -148,14 +148,14 @@
       "questionId": "Q0.56",
       "title": "Sum of Factorials from 1 to N",
       "level": 1,
-      "category": "General",
-      "difficulty": "Easy",
+      "category": "Math",
+      "difficulty": "Beginner",
       "language": "java",
       "languages": [
         "java"
       ],
-      "folderPath": "Problems/Level-1/General/Q0.56-sum-of-factorials-from-1-to-n",
-      "lastSolvedAt": "2026-12-19T14:24:39.198Z"
+      "folderPath": "Problems/Level-1/Math/Q0.56-sum-of-factorials-from-1-to-n",
+      "lastSolvedAt": "2026-12-20T12:41:14.650Z"
     },
     "Q0.59": {
       "questionId": "Q0.59",
@@ -185,5 +185,5 @@
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-20T12:39:58.330Z"
+  "lastSynced": "2026-12-20T12:41:14.650Z"
 }
