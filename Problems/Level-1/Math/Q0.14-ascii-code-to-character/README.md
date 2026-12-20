@@ -8,5 +8,4 @@
 
 ## Problem
 
-**Print ASCII Value**
-Write a program to accept a Integer as input from the user and print its corresponding Character value.
+Solved on SEED-IT Platform.
