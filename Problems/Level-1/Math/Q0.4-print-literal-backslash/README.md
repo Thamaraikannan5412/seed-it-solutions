@@ -8,5 +8,4 @@
 
 ## Problem
 
-Print the following output:
-\
+Solved on SEED-IT Platform.
