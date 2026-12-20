@@ -161,14 +161,14 @@
       "questionId": "Q0.59",
       "title": "Check Power of Two",
       "level": 1,
-      "category": "General",
-      "difficulty": "Easy",
+      "category": "Math",
+      "difficulty": "Beginner",
       "language": "java",
       "languages": [
         "java"
       ],
-      "folderPath": "Problems/Level-1/General/Q0.59-check-power-of-two",
-      "lastSolvedAt": "2026-12-19T14:24:49.441Z"
+      "folderPath": "Problems/Level-1/Math/Q0.59-check-power-of-two",
+      "lastSolvedAt": "2026-12-20T12:39:58.330Z"
     },
     "Q0.4": {
       "questionId": "Q0.4",
@@ -185,5 +185,5 @@
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-20T12:39:53.471Z"
+  "lastSynced": "2026-12-20T12:39:58.330Z"
 }
