@@ -182,8 +182,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.4-print-literal-backslash",
       "lastSolvedAt": "2026-12-19T14:27:56.800Z"
+    },
+    "Q0.6": {
+      "questionId": "Q0.6",
+      "title": "Read and Print Character",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.6-read-and-print-character",
+      "lastSolvedAt": "2026-12-20T12:48:08.236Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-20T12:41:14.650Z"
+  "lastSynced": "2026-12-20T12:48:08.236Z"
 }
