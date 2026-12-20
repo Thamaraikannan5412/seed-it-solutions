@@ -8,5 +8,4 @@
 
 ## Problem
 
-Print the following output:
-Let's learn 'C' together with "SEED" Team
+Solved on SEED-IT Platform.
