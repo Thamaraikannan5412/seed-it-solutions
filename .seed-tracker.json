@@ -221,8 +221,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.8-read-and-print-message",
       "lastSolvedAt": "2026-12-20T12:55:14.495Z"
+    },
+    "Q0.17": {
+      "questionId": "Q0.17",
+      "title": "Octal or Hexadecimal to Decimal",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.17-octal-or-hexadecimal-to-decimal",
+      "lastSolvedAt": "2026-12-21T13:42:10.937Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-20T12:55:14.495Z"
+  "lastSynced": "2026-12-21T13:42:10.937Z"
 }
