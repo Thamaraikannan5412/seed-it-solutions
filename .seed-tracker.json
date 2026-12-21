@@ -234,8 +234,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.17-octal-or-hexadecimal-to-decimal",
       "lastSolvedAt": "2026-12-21T13:42:10.937Z"
+    },
+    "Q0.19": {
+      "questionId": "Q0.19",
+      "title": "Print Single Percent Sign",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.19-print-single-percent-sign",
+      "lastSolvedAt": "2026-12-21T13:43:22.432Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-21T13:42:10.937Z"
+  "lastSynced": "2026-12-21T13:43:22.433Z"
 }
