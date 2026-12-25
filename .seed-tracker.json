@@ -351,8 +351,21 @@
       ],
       "folderPath": "Problems/Level-1/Arrays/Q0.179-frequency-of-each-digit-in-a-number",
       "lastSolvedAt": "2026-12-25T14:43:28.423Z"
+    },
+    "Q0.180": {
+      "questionId": "Q0.180",
+      "title": "Reverse an Integer",
+      "level": 1,
+      "category": "Arrays",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Arrays/Q0.180-reverse-an-integer",
+      "lastSolvedAt": "2026-12-25T14:43:31.783Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-25T14:43:28.423Z"
+  "lastSynced": "2026-12-25T14:43:31.783Z"
 }
