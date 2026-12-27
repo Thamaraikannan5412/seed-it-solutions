@@ -4,16 +4,17 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-28%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-12-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-16-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-29%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-13-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-16-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **JAVA**: 28 solutions
+- **JAVA**: 29 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-27 | [Q0.24 - Maximum of Two Numbers using Ternary](./Problems/Level-1/Math/Q0.24-maximum-of-two-numbers-using-ternary) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.24-maximum-of-two-numbers-using-ternary) |
 | 2026-12-25 | [Q0.183 - Swap Halves of Phone Number](./Problems/Level-1/Arrays/Q0.183-swap-halves-of-phone-number) | Level 1 | Arrays | `Easy` | java | [View](./Problems/Level-1/Arrays/Q0.183-swap-halves-of-phone-number) |
 | 2026-12-25 | [Q0.179 - Frequency of Each Digit in a Number](./Problems/Level-1/Arrays/Q0.179-frequency-of-each-digit-in-a-number) | Level 1 | Arrays | `Easy` | java | [View](./Problems/Level-1/Arrays/Q0.179-frequency-of-each-digit-in-a-number) |
 | 2026-12-25 | [Q0.181 - Check Palindrome Number](./Problems/Level-1/Arrays/Q0.181-check-palindrome-number) | Level 1 | Arrays | `Easy` | java | [View](./Problems/Level-1/Arrays/Q0.181-check-palindrome-number) |
@@ -38,12 +39,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-19 | [Q0.16 - Zero Padded Integer Formatting](./Problems/Level-1/General/Q0.16-zero-padded-integer-formatting) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.16-zero-padded-integer-formatting) |
 | 2026-12-19 | [Q0.18 - Format Float with Variable Precision](./Problems/Level-1/General/Q0.18-format-float-with-variable-precision) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.18-format-float-with-variable-precision) |
 | 2026-12-19 | [Q0.20 - Print Newline Escape Literal](./Problems/Level-1/General/Q0.20-print-newline-escape-literal) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.20-print-newline-escape-literal) |
-| 2026-12-19 | [Q0.15 - Float to Integer Truncation](./Problems/Level-1/General/Q0.15-float-to-integer-truncation) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.15-float-to-integer-truncation) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (28 Problems)</b></summary>
+<summary><b>Level 1 (29 Problems)</b></summary>
 
 - [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · java
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) `Easy` · java
@@ -64,6 +64,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.21 — Format Two Numbers with Width Padding](./Problems/Level-1/Math/Q0.21-format-two-numbers-with-width-padding) `Beginner` · java
 - [Q0.22 — Print Float in Scientific Notation](./Problems/Level-1/General/Q0.22-print-float-in-scientific-notation) `Easy` · java
 - [Q0.23 — Size of Integer in Bytes](./Problems/Level-1/General/Q0.23-size-of-integer-in-bytes) `Easy` · java
+- [Q0.24 — Maximum of Two Numbers using Ternary](./Problems/Level-1/Math/Q0.24-maximum-of-two-numbers-using-ternary) `Beginner` · java
 - [Q0.56 — Sum of Factorials from 1 to N](./Problems/Level-1/Math/Q0.56-sum-of-factorials-from-1-to-n) `Beginner` · java
 - [Q0.59 — Check Power of Two](./Problems/Level-1/Math/Q0.59-check-power-of-two) `Beginner` · java
 - [Q0.76 — Consecutive Number Triangle Pattern](./Problems/Level-1/General/Q0.76-consecutive-number-triangle-pattern) `Easy` · java
