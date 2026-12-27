@@ -377,8 +377,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.24-maximum-of-two-numbers-using-ternary",
       "lastSolvedAt": "2026-12-27T02:16:49.432Z"
+    },
+    "Q0.25": {
+      "questionId": "Q0.25",
+      "title": "Scan String and Calculate Length",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.25-scan-string-and-calculate-length",
+      "lastSolvedAt": "2026-12-27T02:27:00.047Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-27T02:16:49.432Z"
+  "lastSynced": "2026-12-27T02:27:00.047Z"
 }
