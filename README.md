@@ -4,16 +4,17 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-31%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-14-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-17-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-32%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-14-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-18-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **JAVA**: 31 solutions
+- **JAVA**: 32 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-29 | [Q0.233 - Count Elements Greater Than All Prior Elements](./Problems/Level-1/General/Q0.233-count-elements-greater-than-all-prior-elements) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.233-count-elements-greater-than-all-prior-elements) |
 | 2026-12-29 | [Q0.174 - Find Maximum Digit in a Number](./Problems/Level-1/General/Q0.174-find-maximum-digit-in-a-number) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.174-find-maximum-digit-in-a-number) |
 | 2026-12-27 | [Q0.25 - Scan String and Calculate Length](./Problems/Level-1/Math/Q0.25-scan-string-and-calculate-length) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.25-scan-string-and-calculate-length) |
 | 2026-12-27 | [Q0.24 - Maximum of Two Numbers using Ternary](./Problems/Level-1/Math/Q0.24-maximum-of-two-numbers-using-ternary) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.24-maximum-of-two-numbers-using-ternary) |
@@ -38,12 +39,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-19 | [Q0.14 - ASCII Code to Character](./Problems/Level-1/Math/Q0.14-ascii-code-to-character) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.14-ascii-code-to-character) |
 | 2026-12-19 | [Q0.23 - Size of Integer in Bytes](./Problems/Level-1/General/Q0.23-size-of-integer-in-bytes) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.23-size-of-integer-in-bytes) |
 | 2026-12-19 | [Q0.22 - Print Float in Scientific Notation](./Problems/Level-1/General/Q0.22-print-float-in-scientific-notation) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.22-print-float-in-scientific-notation) |
-| 2026-12-19 | [Q0.16 - Zero Padded Integer Formatting](./Problems/Level-1/General/Q0.16-zero-padded-integer-formatting) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.16-zero-padded-integer-formatting) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (31 Problems)</b></summary>
+<summary><b>Level 1 (32 Problems)</b></summary>
 
 - [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · java
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) `Easy` · java
@@ -76,6 +76,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.180 — Reverse an Integer](./Problems/Level-1/Arrays/Q0.180-reverse-an-integer) `Easy` · java
 - [Q0.181 — Check Palindrome Number](./Problems/Level-1/Arrays/Q0.181-check-palindrome-number) `Easy` · java
 - [Q0.183 — Swap Halves of Phone Number](./Problems/Level-1/Arrays/Q0.183-swap-halves-of-phone-number) `Easy` · java
+- [Q0.233 — Count Elements Greater Than All Prior Elements](./Problems/Level-1/General/Q0.233-count-elements-greater-than-all-prior-elements) `Easy` · java
 
 </details>
 
